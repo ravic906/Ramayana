@@ -83,12 +83,6 @@ jobs:
           test -s build/ramayana-debug.apk
           ls -lh build
 
-      - name: Upload APK artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: ramayana-debug-apk
-          path: build/ramayana-debug.apk
-
       - name: Publish to android-dev pre-release
         env:
           GH_TOKEN: ${{ github.token }}
